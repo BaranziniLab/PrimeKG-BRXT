@@ -1,4 +1,4 @@
-PrimeKGAgent
+PrimeKG
 Copyright 2026 Baranzini Lab, University of California, San Francisco
 
 Licensed under the Apache License, Version 2.0.
@@ -6,7 +6,33 @@ Licensed under the Apache License, Version 2.0.
 Built with the Biorouter BRXT adapter kit 1.0.1 (Apache-2.0), whose
 files are vendored under src/primekgagent/_kit/ and tests/kit_testing/.
 
-Data used by this extension (not bundled; downloaded once on request):
-- PrimeKG version 2.1, Harvard Dataverse doi:10.7910/DVN/IXA7BM, CC0 1.0.
-  Chandak P, Huang K, Zitnik M. Building a knowledge graph to enable precision
-  medicine. Scientific Data 10, 67 (2023). https://github.com/mims-harvard/PrimeKG
+Third-party software installed as dependencies
+
+* FastMCP, version 4.2.4
+  https://github.com/PrefectHQ/fastmcp
+  Licence: Apache-2.0
+  Credit: Prefect
+
+* HTTPX, version 0.28.1
+  https://github.com/encode/httpx
+  Copyright © 2019, [Encode OSS Ltd](https://www.encode.io/).
+  Licence: BSD-3-Clause
+  Credit: Encode OSS Ltd
+
+* Pydantic, version 2.13.4
+  https://github.com/pydantic/pydantic
+  Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.
+  Licence: MIT
+  Credit: Pydantic Services Inc. and individual contributors
+
+* MCP Python SDK, version 2.3.0
+  https://github.com/modelcontextprotocol/python-sdk
+  Copyright (c) 2024 Anthropic, PBC
+  Licence: MIT
+  Credit: Anthropic, PBC
+
+PrimeKG 2.1 is credited to Payal Chandak, Kexin Huang and Marinka Zitnik. Harvard Dataverse lists the data under CC0 1.0. The dataset DOI is 10.7910/DVN/IXA7BM. The paper DOI is 10.1038/s41597-023-01960-3.
+
+See “Provenance and credits” in README.md.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
