@@ -77,6 +77,8 @@ Original work of the Baranzini Lab.
 - [PrimeKG 2.1](https://doi.org/10.7910/DVN/IXA7BM) is credited to Payal Chandak, Kexin Huang and Marinka Zitnik. Harvard Dataverse lists its data licence as [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Cite Payal Chandak, *PrimeKG*, Harvard Dataverse, V2 (2022), [doi:10.7910/DVN/IXA7BM](https://doi.org/10.7910/DVN/IXA7BM), and Chandak, Huang and Zitnik, *Building a knowledge graph to enable precision medicine*, Scientific Data 10, 67 (2023), [doi:10.1038/s41597-023-01960-3](https://doi.org/10.1038/s41597-023-01960-3).
 - [Harvard Dataverse](https://dataverse.harvard.edu/) is credited separately for its service. Its [General Terms of Use](https://dataverse.harvard.edu/api/info/applicationTermsOfUse) refer to separate API terms. The [Dataverse Community Norms](https://dataverse.org/best-practices/dataverse-community-norms) request the data citation and ask third-party API applications to post both sets of terms and disclose lack of affiliation. The full API terms were unavailable during the November 27, 2026 review.
 
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
+
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
