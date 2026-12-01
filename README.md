@@ -1,4 +1,4 @@
-# PrimeKGAgent
+# PrimeKG
 
 Download the PrimeKG precision medicine knowledge graph once from Harvard Dataverse and query it on this computer: node lookup, neighbours and short paths between drugs, diseases, genes and phenotypes. No key needed.
 
@@ -56,6 +56,26 @@ Push a tag `vX.Y.Z` equal to the manifest version to publish a release. The rele
 workflow refuses any other tag. Do not edit `src/primekgagent/_kit/` or `tests/kit_testing/`:
 they are vendored from the kit in the Biorouter repository
 (`scripts/brxt-adapter-kit/`, documented in `docs/extensions/brxt-adapter-kit.md`).
+
+## Provenance and credits
+
+Made by the Baranzini Lab (Wanjun Gu, UCSF).
+
+Original work of the Baranzini Lab.
+
+### Sources
+
+| Source | Version | Licence | Credit |
+| --- | --- | --- | --- |
+| [fastmcp](https://github.com/PrefectHQ/fastmcp) | 4.2.4 | Apache-2.0 | Prefect |
+| [httpx](https://github.com/encode/httpx) | 0.28.1 | BSD-3-Clause | Encode OSS Ltd |
+| [pydantic](https://github.com/pydantic/pydantic) | 2.13.4 | MIT | Pydantic Services Inc. and individual contributors |
+| [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | 2.3.0 | MIT | Anthropic, PBC |
+
+### Data and service credits
+
+- [PrimeKG 2.1](https://doi.org/10.7910/DVN/IXA7BM) is credited to Payal Chandak, Kexin Huang and Marinka Zitnik. Harvard Dataverse lists its data licence as [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Cite Payal Chandak, *PrimeKG*, Harvard Dataverse, V2 (2022), [doi:10.7910/DVN/IXA7BM](https://doi.org/10.7910/DVN/IXA7BM), and Chandak, Huang and Zitnik, *Building a knowledge graph to enable precision medicine*, Scientific Data 10, 67 (2023), [doi:10.1038/s41597-023-01960-3](https://doi.org/10.1038/s41597-023-01960-3).
+- [Harvard Dataverse](https://dataverse.harvard.edu/) is credited separately for its service. Its [General Terms of Use](https://dataverse.harvard.edu/api/info/applicationTermsOfUse) refer to separate API terms. The [Dataverse Community Norms](https://dataverse.org/best-practices/dataverse-community-norms) request the data citation and ask third-party API applications to post both sets of terms and disclose lack of affiliation. The full API terms were unavailable during the November 27, 2026 review.
 
 ## License
 
